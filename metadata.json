@@ -1,0 +1,5 @@
+{
+  "name": "AutoDev 2.0",
+  "description": "Autonomous Developer & Deployment System Dashboard. Manages Cline CLI, Kestra Workflows, Oumi RL Training, and Vercel Deployments.",
+  "requestFramePermissions": []
+}
